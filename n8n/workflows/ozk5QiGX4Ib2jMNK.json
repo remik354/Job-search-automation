@@ -1,0 +1,1275 @@
+{
+  "updatedAt": "2025-12-01T15:09:42.000Z",
+  "createdAt": "2025-11-20T14:05:56.118Z",
+  "id": "ozk5QiGX4Ib2jMNK",
+  "name": "Job Search Automation (Rémi)",
+  "description": null,
+  "active": false,
+  "isArchived": false,
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        2688,
+        272
+      ],
+      "id": "34c0b7f8-59d3-4a2f-88db-76fcb7169105",
+      "name": "Loop Over Items"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1vkBhnk_6iVprTZSWFt0P5t4ozPIDPndsazcWnPWNOuU",
+          "mode": "list",
+          "cachedResultName": "Job application listing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vkBhnk_6iVprTZSWFt0P5t4ozPIDPndsazcWnPWNOuU/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Feuille 1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vkBhnk_6iVprTZSWFt0P5t4ozPIDPndsazcWnPWNOuU/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Date": "={{ $json.scrapping_date }}",
+            "Job Title": "={{ $json.title }}",
+            "Company": "={{ $json.company }}",
+            "Location ": "={{ $json.location }}",
+            "Job URL": "={{ $json.url }}",
+            "AI Score": "={{ $json.score }}",
+            "Match %": "={{ $json.matchPercent }}",
+            "Key Pros": "={{ $json.pros }}",
+            "Key Cons": "={{ $json.cons }}",
+            "Full Analysis": "={{ $json.fullAnalysis }}",
+            "ID": "={{ $json.id}}",
+            "Posted at": "={{ $json.posted_at }}",
+            "Via": "={{ $json.via }}",
+            "Recommendation": "={{ $json.recommendation }}",
+            "Tech Stack": "={{ $json.techStackAlignment }}",
+            "Experience LVL": "={{ $json.experienceLevel }}",
+            "Applied to ?": "New"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Applied to ?",
+              "displayName": "Applied to ?",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Job Title",
+              "displayName": "Job Title",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Company",
+              "displayName": "Company",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "AI Score",
+              "displayName": "AI Score",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Recommendation",
+              "displayName": "Recommendation",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Experience LVL",
+              "displayName": "Experience LVL",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Posted at",
+              "displayName": "Posted at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Tech Stack",
+              "displayName": "Tech Stack",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Key Pros",
+              "displayName": "Key Pros",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Key Cons",
+              "displayName": "Key Cons",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Full Analysis",
+              "displayName": "Full Analysis",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Location ",
+              "displayName": "Location ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Match %",
+              "displayName": "Match %",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Via",
+              "displayName": "Via",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Job URL",
+              "displayName": "Job URL",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Date",
+              "displayName": "Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "ID",
+              "displayName": "ID",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        3616,
+        272
+      ],
+      "id": "f235e1f3-5a08-4c63-9325-440e726b8853",
+      "name": "Append row in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "uyeEbbNgWahUjty4",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n    \"query_1\": {\n      \"keyword\": \"data scientist\",\n      \"max_jobs\": 25\n    },\n    \"query_2\": {\n      \"keyword\": \"machine learning engineer\",\n      \"max_jobs\": 25\n    },\n    \"query_3\": {\n      \"keyword\": \"ai engineer\",\n      \"max_jobs\": 25\n  }\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        832,
+        320
+      ],
+      "id": "0b2f3fa7-d81d-4b76-8bef-d82dc7929085",
+      "name": "Edit Fields",
+      "alwaysOutputData": false,
+      "executeOnce": false
+    },
+    {
+      "parameters": {
+        "numberInputs": 3
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1760,
+        304
+      ],
+      "id": "e07f9a51-3123-4327-801a-b6c1da7cd718",
+      "name": "Merge"
+    },
+    {
+      "parameters": {
+        "mode": "combineBySql",
+        "query": "SELECT input1.* FROM input1 \nLEFT JOIN input2 ON input1.id = input2.ID\nWHERE input2.ID IS NULL",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        2432,
+        272
+      ],
+      "id": "104f5e27-04c3-4f61-adfe-e0bcca972f84",
+      "name": "Merge1"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "1vkBhnk_6iVprTZSWFt0P5t4ozPIDPndsazcWnPWNOuU",
+          "mode": "list",
+          "cachedResultName": "Job application listing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vkBhnk_6iVprTZSWFt0P5t4ozPIDPndsazcWnPWNOuU/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Feuille 1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vkBhnk_6iVprTZSWFt0P5t4ozPIDPndsazcWnPWNOuU/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Applied to ?": "No",
+            "ID": "={{ $json.ID }}"
+          },
+          "matchingColumns": [
+            "ID"
+          ],
+          "schema": [
+            {
+              "id": "Applied to ?",
+              "displayName": "Applied to ?",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Job Title",
+              "displayName": "Job Title",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Company",
+              "displayName": "Company",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "AI Score",
+              "displayName": "AI Score",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Experience LVL",
+              "displayName": "Experience LVL",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Recommendation",
+              "displayName": "Recommendation",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Date",
+              "displayName": "Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Posted at",
+              "displayName": "Posted at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Tech Stack",
+              "displayName": "Tech Stack",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Key Pros",
+              "displayName": "Key Pros",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Key Cons",
+              "displayName": "Key Cons",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Full Analysis",
+              "displayName": "Full Analysis",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Location ",
+              "displayName": "Location ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Match %",
+              "displayName": "Match %",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Via",
+              "displayName": "Via",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Job URL",
+              "displayName": "Job URL",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "ID",
+              "displayName": "ID",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "row_number",
+              "displayName": "row_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true,
+              "readOnly": true,
+              "removed": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        240,
+        144
+      ],
+      "id": "e1dd6468-b44f-41d5-8062-89d3a3884e3e",
+      "name": "Update row in sheet",
+      "alwaysOutputData": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "uyeEbbNgWahUjty4",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "d76863a4-5417-4d51-8c40-b3db7fb78588",
+              "leftValue": "={{ $json[\"Applied to ?\"] }}",
+              "rightValue": "New",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        16,
+        352
+      ],
+      "id": "69be850f-4069-4c96-9d9d-aec3c7c9b8ac",
+      "name": "If",
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "366519dd-c6f6-4c1a-bf46-b8ab1d2e8b9b",
+              "leftValue": "={{ $json.real_posted_date }}",
+              "rightValue": "={{ DateTime.fromISO($json.scrapping_date.replace(' ', 'T').replace(' UTC', 'Z')).minus({ days: 15 }) }}",
+              "operator": {
+                "type": "dateTime",
+                "operation": "afterOrEquals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2192,
+        384
+      ],
+      "id": "60beca89-4b16-4ce7-8b6a-b722df1cc86e",
+      "name": "If1"
+    },
+    {
+      "parameters": {
+        "language": "python",
+        "pythonCode": "from datetime import datetime, timedelta\nimport re\n\nitems = _input.all()\n\nfor item in items:\n    row = item.json\n    \n    posted_at_str = row.get(\"posted_at\", \"\")\n    scraping_date_str = row.get(\"scrapping_date\", \"\")\n    \n    calculated_iso = scraping_date_str\n\n    if posted_at_str and scraping_date_str:\n        try:\n            clean_scraping_str = scraping_date_str.replace(\" UTC\", \"\")\n            current_date = datetime.strptime(clean_scraping_str, \"%Y-%m-%d %H:%M:%S\")\n\n            match = re.search(r'(\\d+)\\s+(minute|heure|jour|semaine|mois)', posted_at_str.lower())\n            \n            if match:\n                value = int(match.group(1))\n                unit = match.group(2)\n                \n                delta = timedelta(0)\n                \n                if unit.startswith('minute'):\n                    delta = timedelta(minutes=value)\n                elif unit.startswith('heure'):\n                    delta = timedelta(hours=value)\n                elif unit.startswith('jour'):\n                    delta = timedelta(days=value)\n                elif unit.startswith('semaine'):\n                    delta = timedelta(weeks=value)\n                elif unit.startswith('mois'):\n                    delta = timedelta(days=value * 30)\n\n                real_date = current_date - delta\n                \n                calculated_iso = real_date.isoformat()\n\n        except Exception as e:\n            pass\n\n    row[\"real_posted_date\"] = calculated_iso\n\nreturn items"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1984,
+        384
+      ],
+      "id": "bf5cab24-4d59-4d6e-bdfe-90864992fc85",
+      "name": "Code in Python (Beta)2"
+    },
+    {
+      "parameters": {
+        "sendTo": "remi.koury@gmail.com",
+        "subject": "=Job Application update :  {{ $json.job_count }} scrapped !",
+        "message": "={{ $json.html_content }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        3296,
+        -112
+      ],
+      "id": "49cb026b-02e3-4eb5-8140-2c9a049d16a4",
+      "name": "Send a message",
+      "webhookId": "e683e760-4797-46ca-a9d4-ec2a5d389b58",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "UOMxlD9wrhHrTeyP",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "combineBySql",
+        "query": "SELECT * FROM input1",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        464,
+        352
+      ],
+      "id": "7a4d2921-4510-422e-b2f6-99ce48b49c73",
+      "name": "Merge2",
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1vkBhnk_6iVprTZSWFt0P5t4ozPIDPndsazcWnPWNOuU",
+          "mode": "list",
+          "cachedResultName": "Job application listing (Rémi)",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vkBhnk_6iVprTZSWFt0P5t4ozPIDPndsazcWnPWNOuU/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Feuille 1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vkBhnk_6iVprTZSWFt0P5t4ozPIDPndsazcWnPWNOuU/edit#gid=0"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -192,
+        224
+      ],
+      "id": "57864cda-830b-4b6d-9e73-fc7d2d8704df",
+      "name": "Get existing jobs",
+      "alwaysOutputData": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "uyeEbbNgWahUjty4",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "## Update previous Jobs\nAutomatically change the \"Applied\" status of the jobs from \"New\" to \"No\"",
+        "height": 464,
+        "width": 880
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -256,
+        48
+      ],
+      "typeVersion": 1,
+      "id": "155b1b81-25d5-4261-815a-4264f1390cda",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "content": "## Get new jobs via SEPAPI\nGet new jobs according to the 3 queries specifid before",
+        "height": 640,
+        "width": 448
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        1168,
+        48
+      ],
+      "typeVersion": 1,
+      "id": "e822a752-f9db-4b3c-9951-3a0cae25d6c8",
+      "name": "Sticky Note1"
+    },
+    {
+      "parameters": {
+        "content": "## Write 3 search queries\nWith the format :\n\n```  json\n{\n    \"query_1\": {\n      \"keyword\": \"\",\n      \"max_jobs\": N\n    }, ...\n}\n```",
+        "height": 448,
+        "width": 320
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        720,
+        48
+      ],
+      "typeVersion": 1,
+      "id": "e01aa363-87ea-4376-9e3c-d96df7ccec7f",
+      "name": "Sticky Note2"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:5000/scrape/google-jobs",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "serpApi",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n    \"location\": \"Île-de-France\",\n    \"keyword\": \"{{ $json.query_1.keyword }}\",\n    \"max_jobs\": {{ $json.query_1.max_jobs }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        1232,
+        144
+      ],
+      "id": "38d0f8d9-4f8a-4b98-8aff-dc030ccdf834",
+      "name": "SERPAPI Q1",
+      "executeOnce": false,
+      "alwaysOutputData": true,
+      "credentials": {
+        "serpApi": {
+          "id": "21SXEhzmA6AEwnmg",
+          "name": "SerpAPI account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "language": "python",
+        "pythonCode": "import json\n\n# Get jobs from previous node\njobs_data = items[0]['json']\n\n# get all jobs\njobs = []\n\n# Parse and filter jobs\nfiltered_jobs = []\n\nfor job in jobs_data.get('jobs', []):  # Limit to 10 jobs\n    job_info = {\n        'id': job.get('id', ''),\n        'title': job.get('title', ''),\n        'company': job.get('company', ''),\n        'location': job.get('location', ''),\n        'url': job.get('url', ''),\n        'description': job.get('description', ''),\n        \"scrapping_date\": job.get('scrapping_date', ''),\n        \"posted_at\": job.get('posted_at', ''),\n        'via': job.get('via', '')\n    }\n\n    jobs.append(job_info)\n  \n    # Filter: only jobs with specific keywords\n    # keywords = ['python', 'ai', 'machine learning', 'data']\n    # if any(keyword.lower() in job_info['title'].lower() or \n    #        keyword.lower() in job_info['description'].lower() \n    #        for keyword in keywords):\n    #     filtered_jobs.append(job_info)\n\nreturn jobs"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1456,
+        144
+      ],
+      "id": "f7f7a9fd-d94a-46e8-82f6-4cd568a556cc",
+      "name": "Format JSON Q1",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:5000/scrape/google-jobs",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "serpApi",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n    \"location\": \"Île-de-France\",\n    \"keyword\": \"{{ $json.query_2.keyword }}\",\n    \"max_jobs\": {{ $json.query_2.max_jobs }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        1232,
+        320
+      ],
+      "id": "98f58d1b-d6a0-48a1-a3d5-55a4fa3bf02b",
+      "name": "SERPAPI Q2",
+      "executeOnce": false,
+      "alwaysOutputData": true,
+      "credentials": {
+        "serpApi": {
+          "id": "21SXEhzmA6AEwnmg",
+          "name": "SerpAPI account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:5000/scrape/google-jobs",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "serpApi",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n    \"location\": \"Île-de-France\",\n    \"keyword\": \"{{ $json.query_3.keyword }}\",\n    \"max_jobs\": {{ $json.query_3.max_jobs }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        1232,
+        496
+      ],
+      "id": "fd17d816-2b07-431f-8174-bfe6e0c795df",
+      "name": "SERPAPI Q",
+      "executeOnce": false,
+      "alwaysOutputData": true,
+      "credentials": {
+        "serpApi": {
+          "id": "21SXEhzmA6AEwnmg",
+          "name": "SerpAPI account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "language": "python",
+        "pythonCode": "import json\n\n# Get jobs from previous node\njobs_data = _input.first().json.jobs\n\n# get all jobs\njobs = []\n\n# Parse jobs\nfor job in jobs_data:\n    job_info = {\n        'id': job.get('id', ''),\n        'title': job.get('title', ''),\n        'company': job.get('company', ''),\n        'location': job.get('location', ''),\n        'url': job.get('url', ''),\n        'description': job.get('description', ''),\n        \"scrapping_date\": job.get('scrapping_date', ''),\n        \"posted_at\": job.get('posted_at', ''),\n        'via': job.get('via', '')\n    }\n\n    jobs.append(job_info)\n\nreturn jobs"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1456,
+        320
+      ],
+      "id": "07e167ec-db03-4bed-9fcf-469b6556470d",
+      "name": "Format JSON Q2",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "language": "python",
+        "pythonCode": "import json\n\n# Get jobs from previous node\njobs_data = items[0]['json']\n\n# get all jobs\njobs = []\n\n# Parse and filter jobs\nfiltered_jobs = []\n\nfor job in jobs_data.get('jobs', []):  # Limit to 10 jobs\n    job_info = {\n        'id': job.get('id', ''),\n        'title': job.get('title', ''),\n        'company': job.get('company', ''),\n        'location': job.get('location', ''),\n        'url': job.get('url', ''),\n        'description': job.get('description', ''),\n        \"scrapping_date\": job.get('scrapping_date', ''),\n        \"posted_at\": job.get('posted_at', ''),\n        'via': job.get('via', '')\n    }\n\n    jobs.append(job_info)\n  \n    # Filter: only jobs with specific keywords\n    # keywords = ['python', 'ai', 'machine learning', 'data']\n    # if any(keyword.lower() in job_info['title'].lower() or \n    #        keyword.lower() in job_info['description'].lower() \n    #        for keyword in keywords):\n    #     filtered_jobs.append(job_info)\n\nreturn jobs"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1456,
+        496
+      ],
+      "id": "3fd8c055-5ec9-41a9-88d1-b4ade485fec8",
+      "name": "Format JSON Q3",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "content": "## Merge and filter respnses, < 15 days\nMerge SERPAPI responses and filter the jobs' post date according to needed (default= 15).\nExclude jobs already obtained in previous iterations.",
+        "height": 368,
+        "width": 864
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        1712,
+        176
+      ],
+      "typeVersion": 1,
+      "id": "c804c8c5-0847-43c8-b93e-704fd1539dfc",
+      "name": "Sticky Note3"
+    },
+    {
+      "parameters": {
+        "content": "## Process jobs\n- FOR EACH JOB\n-- Process description via LM studio (local LLM) \n-- Write outcome into a google sheet\n",
+        "height": 448,
+        "width": 1152
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        2624,
+        96
+      ],
+      "typeVersion": 1,
+      "id": "0ec4c997-c6b5-4bb7-a059-1a348e334796",
+      "name": "Sticky Note4"
+    },
+    {
+      "parameters": {
+        "language": "python",
+        "pythonCode": "import json\nimport re\n\n# Get job data\njob = items[0]['json']\n\ndef is_student_contract(title, description):\n    \"\"\"\n    Detects if the job is explicitly a student contract based on the Title.\n    Scanning description is risky (mentions of 'mentoring interns'), so we focus on Title.\n    \"\"\"\n    title_lower = title.lower()\n    \n    # Mots-clés qui tuent le match immédiatement\n    # (Stage, Intern, Internship, Stagiaire, Alternance, Apprenti, Thesis, Thèse, Contrat Pro)\n    patterns = [\n        r\"\\bstage\\b\", r\"\\bstagiaire\\b\", \n        r\"\\bintern\\b\", r\"\\binternship\\b\", \n        r\"\\balternan\", r\"\\bapprenti\", # Catch alternance, alternant, apprentissage\n        r\"\\bthesis\\b\", r\"\\bthèse\\b\",\n        r\"\\bcontrat pro\"\n    ]\n    \n    for pat in patterns:\n        if re.search(pat, title_lower):\n            return True\n    return False\n\ndef extract_qualifications(description):\n    \"\"\"\n    Extract qualifications section to reduce token usage.\n    \"\"\"\n    description_lower = description.lower()\n    section_markers = [\n        r\"(?:requirements?|qualifications?|skills?|what we.{0,30}looking|you have)\",\n        r\"(?:must have|should have|required|needed)\",\n        r\"(?:profil|compétences|qualités|expérience requise|nous recherchons)\",\n        r\"(?:vous devez|vous avez|criterias?)\",\n    ]\n\n    for marker in section_markers:\n        match = re.search(marker, description_lower)\n        if match:\n            start_pos = match.start()\n            section_end_markers = [\n                r\"(?:benefits|avantages|pourquoi nous|why join|what we offer)\",\n                r\"(?:about us|à propos|candidature|how to apply)\",\n                r\"(?:processus|process|contact)\",\n            ]\n            end_pos = len(description)\n            for end_marker in section_end_markers:\n                end_match = re.search(end_marker, description_lower[start_pos:])\n                if end_match:\n                    end_pos = start_pos + end_match.start()\n                    break\n            section = description[start_pos:end_pos].strip()\n            if len(section) > 100:\n                return section[:1200]\n    return description[:1200]\n\n# --- PRE-ANALYSIS FOR WARNING INJECTION ---\nis_student_job = is_student_contract(job.get('title', ''), job.get('description', ''))\nwarning_msg = \"\"\nif is_student_job:\n    warning_msg = \"🚨 CRITICAL WARNING: The job title suggests this is an INTERNSHIP or APPRENTICESHIP. You MUST reject this immediately with Score 0/10.\"\n\n\n# ==================== PROMPT CONSTRUCTION ====================\n\nprompt_template = f\"\"\"Analyze this job opportunity for a junior AI/ML engineer.\n\n{warning_msg}\n\nCANDIDATE PROFILE:\n- Contract Requirement: PERMANENT (CDI) ONLY. NO Internships (Stages), NO Apprenticeships (Alternance).\n- Experience: 1 year in Data Science/ML (Junior level).\n- Technical Skills: Python (intermediate), PyTorch, Scikit-learn, PySpark, SQL.\n- Education: Master's in Data Science & Engineering diploma.\n- Goal: AI/ML development, production, research.\n\nJOB DETAILS:\nTitle: {job.get('title', '')}\nCompany: {job.get('company', '')}\nPosted: {job.get('posted_date', '')}\n\nQUALIFICATIONS EXTRACT (Context):\n{extract_qualifications(job.get('description', ''))}\n\nEVALUATION INSTRUCTIONS:\nCheck the Title and Description strictly for contract type.\nIf the job is a \"Stage\", \"Internship\", \"Alternance\", \"Apprenticeship\" or \"Thesis\":\n-> Set Score to 0/10\n-> Set Recommendation to SKIP\n-> State \"Student Contract\" as the reason.\n\nOtherwise, evaluate based on:\n1. Experience Level (Junior friendly?)\n2. Tech Stack Match\n\nProvide your analysis in this EXACT format:\n\nContract Type: [✓ CDI/PERMANENT / ✗ STAGE/ALTERNANCE]\nExperience Level: [✓ JUNIOR-FRIENDLY / ✗ TOO SENIOR]\nRecency: [✓ RECENT / ~ ACCEPTABLE / ✗ OUTDATED]\n\nScore: X/10\nMatch: XX%\nPros: [Key strengths]\nCons: [Concerns]\nTech Stack Alignment: [Tools list]\nRecommendation: [APPLY/CONSIDER/SKIP]\nSummary: [One sentence synthesis]\"\"\"\n\n\n# ==================== API CALL ====================\n\npayload = {\n    \"messages\": [\n        {\n            \"role\": \"system\",\n            \"model\": \"local-model\",\n            \"content\": \"\"\"You are a career advisor.\nKILL RULE: The candidate absolutely REFUSES internships (stages) and apprenticeships (alternance). \nIf the job title or description indicates a student contract, you MUST return a Score of 0/10 and Recommendation SKIP, regardless of how good the tech stack matches.\nBe strict on this.\"\"\",\n        },\n        {\"role\": \"user\", \"content\": prompt_template},\n    ],\n    \"temperature\": 0.1, # Lower temperature for stricter adherence to rules\n    \"max_tokens\": 500,\n}\n\nreturn {\n    'json': {\n        'payload': payload,\n        'original_job': job\n    }\n}"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2944,
+        192
+      ],
+      "id": "4c4f93da-1397-4ef0-a239-4ccde92f18dd",
+      "name": "PYTHON Prompt instructions"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:1234/v1/chat/completions",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.payload }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        3168,
+        192
+      ],
+      "id": "2254b3aa-937f-4883-a86f-56053b47222e",
+      "name": "LLM ANALYSIS"
+    },
+    {
+      "parameters": {
+        "language": "python",
+        "pythonCode": "import json\nimport re\n\n# Récupérer la réponse du LLM (nœud actuel)\nllm_data = items[0][\"json\"]\n\n# Extraire le contenu de la réponse\nif isinstance(llm_data, list):\n    llm_response = llm_data[0][\"choices\"][0][\"message\"][\"content\"]\nelse:\n    llm_response = llm_data[\"choices\"][0][\"message\"][\"content\"]\n\n# Récupérer les données originales du job (depuis le nœud précédent)\noriginal_job = _('PYTHON Prompt instructions').first().json.original_job\n\n# Si originalJob n'existe pas, essayer de récupérer depuis le premier item\nif not original_job:\n    original_job = {\n        \"id\": items[0][\"json\"].get(\"id\", \"Unknown\"),\n        \"title\": items[0][\"json\"].get(\"title\", \"Unknown\"),\n        \"company\": items[0][\"json\"].get(\"company\", \"Unknown\"),\n        \"location\": items[0][\"json\"].get(\"location\", \"Unknown\"),\n        \"url\": items[0][\"json\"].get(\"url\", \"No URL\"),\n        \"scrapping_date\": items[0][\"json\"].get(\"scrapping_date\", \"\"),\n        \"via\": items[0][\"json\"].get(\"via\", \"\"),\n        \"posted_at\": items[0][\"json\"].get(\"posted_at\", \"\"),\n    }\n\n# ==================== EXTRACTION HELPERS ====================\n\n\ndef extract_field(pattern, text, default=\"\"):\n    \"\"\"Extract a field using regex pattern\"\"\"\n    match = re.search(pattern, text, re.IGNORECASE | re.DOTALL)\n    return match.group(1).strip() if match else default\n\n\ndef extract_yes_no_field(pattern, text):\n    \"\"\"Extract YES/NO field (returns True/False/None)\"\"\"\n    match = re.search(pattern, text, re.IGNORECASE)\n    if match:\n        status = match.group(1).strip()\n        if \"✓\" in status or \"yes\" in status.lower():\n            return True\n        elif \"✗\" in status or \"no\" in status.lower():\n            return False\n    return None\n\n\ndef extract_status_with_reason(pattern, text):\n    \"\"\"Extract status and reason (e.g., 'Experience Level: ✓ JUNIOR-FRIENDLY - reason')\"\"\"\n    match = re.search(pattern, text, re.IGNORECASE | re.DOTALL)\n    if match:\n        full_text = match.group(1).strip()\n        # Split on first dash after checkmark/cross\n        parts = re.split(r\"\\s*[-–]\\s*\", full_text, 1)\n        status = parts[0].strip()\n        reason = parts[1].strip() if len(parts) > 1 else \"\"\n        return {\"status\": status, \"reason\": reason}\n    return {\"status\": \"\", \"reason\": \"\"}\n\n\n# ==================== PARSE LLM RESPONSE ====================\n\n# Extract numeric scores\nscore_match = re.search(r\"Score:\\s*(\\d+)\", llm_response, re.IGNORECASE)\nscore = int(score_match.group(1)) if score_match else 0\n\nmatch_match = re.search(r\"Match:\\s*(\\d+)%\", llm_response, re.IGNORECASE)\nmatch_percent = int(match_match.group(1)) if match_match else 0\n\n# Extract status fields\nexperience_level = extract_status_with_reason(\n    r\"Experience Level:\\s*(.*?)(?=\\n|Recency:)\", llm_response\n)\nrecency = extract_status_with_reason(r\"Recency:\\s*(.*?)(?=\\n|Score:)\", llm_response)\n\n# Extract text fields\nrecommendation = extract_field(\n    r\"Recommendation:\\s*(APPLY|CONSIDER|SKIP)\", llm_response, \"UNKNOWN\"\n)\npros = extract_field(\n    r\"Pros:(.*?)(?=Cons:|Tech Stack|Required vs|Recommendation:|Summary:|$)\",\n    llm_response,\n    \"Not specified\",\n)\ncons = extract_field(\n    r\"Cons:(.*?)(?=Tech Stack|Required vs|Recommendation:|Summary:|$)\",\n    llm_response,\n    \"Not specified\",\n)\ntech_stack = extract_field(\n    r\"Tech Stack Alignment:(.*?)(?=Required vs|Recommendation:|Summary:|$)\",\n    llm_response,\n    \"Not specified\",\n)\nrequired_vs_available = extract_field(\n    r\"Required vs Available Skills:(.*?)(?=Recommendation:|Summary:|$)\",\n    llm_response,\n    \"Not specified\",\n)\nsummary = extract_field(r\"Summary:(.*?)$\", llm_response, \"No summary\")\n\n# ==================== BUILD RESULT ====================\n\nresult = {\n    # Original job data\n    \"id\": original_job.get(\"id\", \"\"),\n    \"scrapping_date\": original_job.get(\"scrapping_date\", \"\"),\n    \"via\": original_job.get(\"via\", \"\"),\n    \"posted_at\": original_job.get(\"real_posted_date\", \"\"),\n    \"title\": original_job.get(\"title\", \"Unknown\"),\n    \"company\": original_job.get(\"company\", \"Unknown\"),\n    \"location\": original_job.get(\"location\", \"Unknown\"),\n    \"url\": original_job.get(\"url\", \"No URL\"),\n    # Scores\n    \"score\": score,\n    \"matchPercent\": match_percent,\n    # Status evaluations\n    \"experienceLevel\": experience_level[\"status\"],\n    \"recency\": {\"status\": recency[\"status\"], \"reason\": recency[\"reason\"]},\n    # Analysis details\n    \"pros\": pros,\n    \"cons\": cons,\n    \"techStackAlignment\": tech_stack,\n    \"requiredVsAvailableSkills\": required_vs_available,\n    # Decision\n    \"recommendation\": recommendation,\n    \"summary\": summary,\n    # Full response for reference\n    \"fullAnalysis\": llm_response,\n}\n\n# Retourner le résultat\nreturn [{'json': result}]"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3392,
+        192
+      ],
+      "id": "6ee256e6-28ec-4134-ac37-ad4155006dcb",
+      "name": "PYTHON Prompt split"
+    },
+    {
+      "parameters": {
+        "content": "## Send Email notification\nSend Email notification about new jobs",
+        "height": 336,
+        "width": 928
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        2768,
+        -272
+      ],
+      "typeVersion": 1,
+      "id": "dd2ffe08-2c69-456c-9dc1-e9c6013a9bd6",
+      "name": "Sticky Note5"
+    },
+    {
+      "parameters": {
+        "language": "python",
+        "pythonCode": "from datetime import datetime\n\ndef get_recommendation_cell(recommendation, url):\n    \"\"\"Crée le bouton d'action (Apply/Skip).\"\"\"\n    rec = str(recommendation).upper()\n    \n    if \"APPLY\" in rec:\n        bg_color = \"#28a745\"\n        label = \"APPLY\"\n        opacity = \"1.0\"\n    elif \"CONSIDER\" in rec:\n        bg_color = \"#e0a800\"\n        label = \"CONSIDER\"\n        opacity = \"1.0\"\n    else:\n        bg_color = \"#dc3545\"\n        label = \"SKIP\"\n        opacity = \"0.8\"\n\n    return f\"\"\"\n    <td style=\"padding: 10px; text-align: center; vertical-align: middle;\">\n        <a href=\"{url}\" style=\"background-color: {bg_color}; opacity: {opacity}; color: white; padding: 5px 10px; text-decoration: none; border-radius: 20px; font-family: sans-serif; font-size: 10px; white-space: nowrap; box-shadow: 0 1px 3px rgba(0,0,0,0.2);\">\n            {label}\n        </a>\n    </td>\n    \"\"\"\n\ndef get_row_bg_by_score(score_val):\n    \"\"\"Fond de ligne selon le score.\"\"\"\n    try:\n        s = float(score_val)\n        if s >= 7: return \"background-color: #f0fff4;\" # Vert très pâle\n        if s >= 5: return \"background-color: #fffbf0;\" # Jaune crème\n        return \"background-color: #fff5f5;\"             # Rouge pâle\n    except:\n        return \"background-color: #ffffff;\"\n\ndef get_date_badge(date_str):\n    \"\"\"Badge de date.\"\"\"\n    try:\n        clean_date = date_str.replace(\"Z\", \"+00:00\")\n        dt = datetime.fromisoformat(clean_date)\n        now = datetime.now(dt.tzinfo)\n        delta = (now - dt).days\n        date_txt = date_str.split(\"T\")[0]\n\n        if delta <= 1:\n            style = \"background-color: #007bff; color: white; border: 1px solid #0056b3;\"\n        elif delta <= 4:\n            style = \"background-color: #e7f5ff; color: #0056b3; border: 1px solid #bce2ff;\"\n        else:\n            style = \"background-color: #f8f9fa; color: #6c757d; border: 1px solid #dee2e6;\"\n\n        return f\"\"\"\n        <span style=\"display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 11px; white-space: nowrap; {style}\">\n            {date_txt}\n        </span>\n        \"\"\"\n    except:\n        return date_str\n\ndef get_experience_style(level_text):\n    lvl = str(level_text).lower()\n    base_style = \"padding: 4px 8px; border-radius: 12px; font-size: 11px; white-space: nowrap; border: 1px solid rgba(0,0,0,0.1);\"\n    \n    if any(x in lvl for x in [\"junior\", \"stage\", \"0-2\"]):\n        return f\"background-color: #d4edda; color: #155724; {base_style}\"\n    elif any(x in lvl for x in [\"too senior\", \"senior\", \"5+\"]):\n        return f\"background-color: #f8d7da; color: #721c24; {base_style}\"\n    return f\"background-color: #e2e3e5; color: #383d41; {base_style}\"\n\ndef get_score_text_style(score_val):\n    \"\"\"Couleur du score SANS GRAS (font-weight: normal).\"\"\"\n    try:\n        s = float(score_val)\n        # J'ai retiré 'font-weight: bold' ici\n        if s >= 7: return \"color: #155724;\" \n        if s >= 5: return \"color: #856404;\" \n        return \"color: #721c24;\"           \n    except:\n        return \"color: #333;\"\n\n# --- TRAITEMENT ---\n\nitems = _input.all()\ncount = len(items)\n\nif count == 0:\n    return [{\"json\": {\"html_content\": \"<p>Aucun job.</p>\", \"job_count\": 0}}]\n\nhtml = f\"\"\"\n<div style=\"font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #333;\">\n    <h2 style=\"color: #2c3e50;\">🚀 Rapport : {count} nouvelles offres</h2>\n    <table style=\"border-collapse: separate; border-spacing: 0 4px; width: 100%; font-size: 13px;\">\n        <thead>\n            <tr style=\"background-color: #343a40; color: white; text-align: left; height: 40px;\">\n                <th style=\"padding: 10px; border-radius: 5px 0 0 5px;\">Poste</th>\n                <th style=\"padding: 10px; text-align: center;\">Avis</th>\n                <th style=\"padding: 10px; text-align: center;\">Niveau</th>\n                <th style=\"padding: 10px; text-align: center;\">Note</th>\n                <th style=\"padding: 10px;\">Entreprise</th>\n                <th style=\"padding: 10px;\">Date</th>\n                <th style=\"padding: 10px;\">Stack</th>\n                <th style=\"padding: 10px; text-align: center; border-radius: 0 5px 5px 0;\">Lien</th>\n            </tr>\n        </thead>\n        <tbody>\n\"\"\"\n\nfor item in items:\n    row = item.json\n\n    title = row.get(\"Job Title\", \"N/A\")\n    company = row.get(\"Company\", \"N/A\")\n    experience_lvl = row.get(\"Experience LVL\", \"N/A\")\n    score = row.get(\"AI Score\", \"0\")\n    stack = row.get(\"Tech Stack\", \"\")\n    url = row.get(\"Job URL\", \"#\")\n    recommendation = row.get(\"Recommendation\", \"SKIP\")\n    date_iso = row.get(\"Posted at\", \"\")\n\n    # Calcul des styles\n    row_bg = get_row_bg_by_score(score)\n    date_badge = get_date_badge(date_iso)\n    reco_html = get_recommendation_cell(recommendation, url)\n    exp_style = get_experience_style(experience_lvl)\n    score_txt_style = get_score_text_style(score)\n\n    # Ajout de height: 60px et vertical-align: middle dans le TR et les TD\n    html += f\"\"\"\n            <tr style=\"{row_bg} height: 60px;\">\n                <td style=\"padding: 0 12px; vertical-align: middle; font-weight: bold; color: #333; border-radius: 5px 0 0 5px;\">{title}</td>\n                \n                {reco_html}\n                \n                <td style=\"padding: 0 12px; vertical-align: middle; text-align: center;\">\n                    <span style=\"{exp_style}\">\n                        {experience_lvl}\n                    </span>\n                </td>\n                \n                <td style=\"padding: 0 12px; vertical-align: middle; text-align: center; font-size: 15px;\">\n                    <span style=\"{score_txt_style}\">{score}</span>\n                </td>\n                \n                <td style=\"padding: 0 12px; vertical-align: middle;\">{company}</td>\n                \n                <td style=\"padding: 0 12px; vertical-align: middle;\">\n                    {date_badge}\n                </td>\n                \n                <td style=\"padding: 0 12px; vertical-align: middle; font-size: 11px; color: #555; max-width: 150px;\"><i>{stack}</i></td>\n                \n                <td style=\"padding: 0 12px; vertical-align: middle; text-align: center; border-radius: 0 5px 5px 0;\">\n                    <a href=\"{url}\" style=\"color: #007bff; text-decoration: none; font-weight: bold; font-size: 18px;\">&rarr;</a>\n                </td>\n            </tr>\n    \"\"\"\n\nhtml += \"\"\"\n        </tbody>\n    </table>\n</div>\n\"\"\"\n\nreturn [{\"json\": {\"html_content\": html, \"job_count\": count}}]"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2960,
+        -112
+      ],
+      "id": "d7e3759e-3f4a-437a-b6fb-a208484cb55e",
+      "name": "PYTHON Email content "
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 5
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -432,
+        224
+      ],
+      "id": "7e279fb0-3aed-4060-8ce4-67379e652343",
+      "name": "Schedule Trigger"
+    }
+  ],
+  "connections": {
+    "Loop Over Items": {
+      "main": [
+        [
+          {
+            "node": "PYTHON Email content ",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "PYTHON Prompt instructions",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append row in sheet": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "SERPAPI Q1",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "SERPAPI Q",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "SERPAPI Q2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge": {
+      "main": [
+        [
+          {
+            "node": "Code in Python (Beta)2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge1": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Update row in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Update row in sheet": {
+      "main": [
+        [
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If1": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in Python (Beta)2": {
+      "main": [
+        [
+          {
+            "node": "If1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge2": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get existing jobs": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 1
+          },
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SERPAPI Q1": {
+      "main": [
+        [
+          {
+            "node": "Format JSON Q1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format JSON Q1": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SERPAPI Q2": {
+      "main": [
+        [
+          {
+            "node": "Format JSON Q2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SERPAPI Q": {
+      "main": [
+        [
+          {
+            "node": "Format JSON Q3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format JSON Q2": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Format JSON Q3": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "PYTHON Prompt instructions": {
+      "main": [
+        [
+          {
+            "node": "LLM ANALYSIS",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "LLM ANALYSIS": {
+      "main": [
+        [
+          {
+            "node": "PYTHON Prompt split",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "PYTHON Prompt split": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "PYTHON Email content ": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get existing jobs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": {
+    "node:Schedule Trigger": {
+      "recurrenceRules": []
+    }
+  },
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "pinData": {},
+  "versionId": "45df9773-59d7-422a-82a9-cb90577f120e",
+  "versionCounter": 148,
+  "triggerCount": 1,
+  "tags": [],
+  "shared": [
+    {
+      "updatedAt": "2025-11-20T14:05:56.119Z",
+      "createdAt": "2025-11-20T14:05:56.119Z",
+      "role": "workflow:owner",
+      "workflowId": "ozk5QiGX4Ib2jMNK",
+      "projectId": "wSPYSTvFZigGctvq",
+      "project": {
+        "updatedAt": "2025-11-20T14:03:14.338Z",
+        "createdAt": "2025-11-20T14:01:24.187Z",
+        "id": "wSPYSTvFZigGctvq",
+        "name": "Remi KHOURY <remi.koury@gmail.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null
+      }
+    }
+  ]
+}
